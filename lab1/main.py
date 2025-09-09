@@ -5,7 +5,6 @@ import tkinter as tk
 class CircleSquareAndTriangle:
     def __init__(self):
         self.root = tk.Tk()
-        self.root.title("METANIT.COM")
         self.root.geometry("900x600")
 
         self.canvas = tk.Canvas(self.root, width=600, height=400, bg="white")
@@ -17,7 +16,9 @@ class CircleSquareAndTriangle:
         self.screen = turtle.TurtleScreen(self.canvas)
 
         self.turtle_pen = turtle.RawTurtle(self.screen)
-        self.turtle_pen.speed(3)
+        self.turtle_pen.speed(5)
+        self.turtle_pen.shape("turtle")
+        self.turtle_pen.color("black")
 
         self.shapes = {
             'circle': {'visible': False, 'coords': (-150, 0), 'color': 'red', 'sides': 36},
